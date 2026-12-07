@@ -601,12 +601,97 @@ function demoWhats(raiz) {
   };
 }
 
+// Estúdio de posts: escolhe as duas fotos, "Montar com IA" deixa o post pronto, troca o modelo e salva
+function demoPosts(raiz) {
+  const app = por(raiz, 'demo-posts');
+  if (!app) return;
+  const antes = por(app, 'ps-antes');
+  const depois = por(app, 'ps-depois');
+  const ia = por(app, 'ps-ia');
+  const salvar = por(app, 'ps-salvar');
+  const modelos = {
+    classico: por(app, 'ps-m-classico'),
+    elegante: por(app, 'ps-m-elegante'),
+    marca: por(app, 'ps-m-marca'),
+  };
+  const modelo = (nome) => {
+    app.classList.remove('m-elegante', 'm-marca');
+    if (nome !== 'classico') app.classList.add('m-' + nome);
+    Object.entries(modelos).forEach(([k, el]) => el.classList.toggle('on', k === nome));
+  };
+
+  if (reduzMovimento) {
+    antes.classList.add('on');
+    depois.classList.add('on');
+    app.classList.add('ia');
+    return;
+  }
+
+  let rodando = false;
+  let cancelado = false;
+  const dorme = async (ms) => {
+    await new Promise((r) => setTimeout(r, ms));
+    if (cancelado) throw CANCELA;
+  };
+  const toca = async (el, ms = 420) => {
+    el.classList.add('toque');
+    await dorme(ms);
+    el.classList.remove('toque');
+  };
+  function zera() {
+    app.classList.remove('ia', 'montando', 'aviso');
+    antes.classList.remove('on', 'toque');
+    depois.classList.remove('on', 'toque');
+    [ia, salvar, ...Object.values(modelos)].forEach((el) => el.classList.remove('toque'));
+    modelo('classico');
+  }
+  async function ciclo() {
+    zera();
+    await dorme(1400);
+    await toca(antes);                       // escolhe a foto inicial
+    antes.classList.add('on');
+    await dorme(900);
+    await toca(depois);                      // e a final
+    depois.classList.add('on');
+    await dorme(1300);
+    await toca(ia);                          // Montar com IA
+    app.classList.add('montando');
+    await dorme(1400);
+    app.classList.remove('montando');
+    app.classList.add('ia');                 // sorriso enquadrado, etiquetas, selo e título
+    await dorme(3000);
+    await toca(modelos.elegante);            // outro modelo
+    modelo('elegante');
+    await dorme(2600);
+    await toca(modelos.marca);               // cores da logo da clínica
+    modelo('marca');
+    await dorme(2600);
+    await toca(salvar);                      // salva a imagem e copia a legenda
+    app.classList.add('aviso');
+    await dorme(2800);
+    app.classList.remove('aviso');
+    await dorme(2600);
+  }
+  async function laco() {
+    if (rodando) return;
+    rodando = true;
+    try { while (!cancelado) await ciclo(); } catch (e) { if (e !== CANCELA) throw e; }
+    rodando = false;
+  }
+  new IntersectionObserver((itens) => {
+    itens.forEach((i) => {
+      if (i.isIntersecting) { cancelado = false; laco(); } else { cancelado = true; }
+    });
+  }, { threshold: 0.35 }).observe(app);
+}
+
 function iniciarDemos(raiz) {
   demoAgenda(raiz);
   demoFinanceiro(raiz);
   demoVoz(raiz);
   demoOdontograma(raiz);
   demoWhats(raiz);
+  demoPosts(raiz);
 }
 iniciarDemos(document);
 

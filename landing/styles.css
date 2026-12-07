@@ -322,12 +322,12 @@ p{margin:0 0 1rem}
 @media (max-width:980px){
   .od-grid{grid-template-columns:1fr;gap:36px}
   /* celular/tablet: título, depois o mockup, depois o texto e os itens */
-  :is(#odontograma,#agenda) .od-grid{display:flex;flex-direction:column;gap:0}
+  :is(#odontograma,#agenda,#posts) .od-grid{display:flex;flex-direction:column;gap:0}
   .od-grid>div:first-child{display:contents}
-  :is(#odontograma,#agenda) .od-grid>div:first-child>h2{order:1;margin:0 0 22px;align-self:stretch;text-align:left}
-  :is(#odontograma,#agenda) .od-grid>.celular{order:2;width:100%;margin:0 auto 26px}
-  :is(#odontograma,#agenda) .od-grid>div:first-child>.lead{order:3;margin:0 0 14px}
-  :is(#odontograma,#agenda) .od-grid>div:first-child>.checks{order:3;margin:0}
+  :is(#odontograma,#agenda,#posts) .od-grid>div:first-child>h2{order:1;margin:0 0 22px;align-self:stretch;text-align:left}
+  :is(#odontograma,#agenda,#posts) .od-grid>.celular{order:2;width:100%;margin:0 auto 26px}
+  :is(#odontograma,#agenda,#posts) .od-grid>div:first-child>.lead{order:3;margin:0 0 14px}
+  :is(#odontograma,#agenda,#posts) .od-grid>div:first-child>.checks{order:3;margin:0}
 }
 
 /* Odontograma por voz (demonstração fiel à tela do app) */
@@ -1741,7 +1741,7 @@ a.card.vant{display:block;color:inherit;text-decoration:none}
 /* ===== Topo com foto (19/11): cena montada com telas REAIS do app; texto por cima do verde no computador ===== */
 .hero-foto{padding-bottom:0}
 @media (max-width:700px){#whatsapp{padding-bottom:24px}#odontograma{padding-top:44px}}  /* celular: menos espaço entre WhatsApp e odontograma */
-@media (max-width:700px){:is(#odontograma,#agenda) .od-grid>div:first-child>.lead{order:2;margin:0 0 22px}:is(#odontograma,#agenda) .od-grid>.celular{order:3}:is(#odontograma,#agenda) .od-grid>div:first-child>.checks{order:4}}  /* celular: texto do odontograma e da agenda acima do mockup */
+@media (max-width:700px){:is(#odontograma,#agenda,#posts) .od-grid>div:first-child>.lead{order:2;margin:0 0 22px}:is(#odontograma,#agenda,#posts) .od-grid>.celular{order:3}:is(#odontograma,#agenda,#posts) .od-grid>div:first-child>.checks{order:4}}  /* celular: texto do odontograma e da agenda acima do mockup */
 @media (max-width:700px){#voz .voz-grid>div:first-child>.lead{order:2;margin:0 0 22px}#voz .voz-grid>.demo{order:3}#voz .voz-grid>div:first-child>.checks{order:4}}  /* celular: texto da evolução por voz acima do mockup */
 @media (max-width:700px){#financeiro .od-grid>div:first-child>.lead{order:2;margin:0 0 22px}#financeiro .od-grid>.fin-palco{order:3}#financeiro .od-grid>div:first-child>.checks{order:4}}  /* celular: texto do financeiro acima do mockup */
 /* textos diferentes no celular: .so-pc aparece só acima de 700px, .so-cel só até 700px */
@@ -1943,3 +1943,54 @@ a.card.vant{display:block;color:inherit;text-decoration:none}
   .planos-grade .plano-valor small{font-size:.8em;font-weight:700}
   .planos-grade .plano-nota{font-size:.76rem}
 }
+
+/* ── Estúdio de posts: antes e depois (demonstração) ───────────────────────── */
+.ps-app{--ps-bg:#f8f6ef;--ps-ink:#29342e;--ps-etq:#435e52;--ps-etq-ini:#8a958d;--ps-etq-ink:#fff;--ps-selo:#ffffff;--ps-logo:#435e52;--ps-fonte:'Outfit',system-ui,sans-serif}
+.ps-app.m-elegante{--ps-bg:#14120f;--ps-ink:#f3ebdd;--ps-etq:#c8a24a;--ps-etq-ini:#3a3631;--ps-etq-ink:#14120f;--ps-selo:#24211c;--ps-logo:#c8a24a;--ps-fonte:'Fraunces',Georgia,serif}
+.ps-app.m-marca{--ps-bg:#e4eff0;--ps-ink:#17474d;--ps-etq:#1f6f78;--ps-etq-ini:#7fa9ae;--ps-etq-ink:#fff;--ps-selo:#ffffff;--ps-logo:#1f6f78;--ps-fonte:'Outfit',system-ui,sans-serif}
+.ps-top{display:flex;align-items:center;gap:8px;padding:2px 4px 10px}
+.ps-top b{flex:1;font-size:1.12rem;font-weight:700}
+.ps-voltar{width:22px;height:22px}
+.ps-icos{display:flex;gap:14px}
+.ps-icos svg{width:21px;height:21px}
+.ps-arte{background:var(--ps-bg);color:var(--ps-ink);border-radius:16px;padding:12px 12px 10px;aspect-ratio:4/5;display:flex;flex-direction:column;gap:8px;box-shadow:0 8px 24px rgba(0,0,0,.14),inset 0 0 0 1px rgba(0,0,0,.06);transition:background .6s,color .6s}
+.ps-fotos{position:relative;flex:1;min-height:0;display:flex;flex-direction:column;gap:6px}
+.ps-slot{position:relative;flex:1;min-height:0;border-radius:12px;overflow:hidden;background:transparent;transition:background .45s}
+.ps-slot.on{background:#d6a185}
+.ps-vazio{position:absolute;inset:0;z-index:2;display:grid;place-content:center;justify-items:center;gap:4px;background:var(--o-card);border:2px dashed color-mix(in srgb,var(--o-muted) 45%,transparent);border-radius:12px;color:var(--o-muted);font-size:.8rem;font-weight:600;transition:opacity .45s,transform .3s}
+.ps-vazio i{font-style:normal;font-size:1.6rem;line-height:1;font-weight:400}
+.ps-slot.toque .ps-vazio{transform:scale(.96);border-color:var(--blue);color:var(--blue)}
+.ps-slot.on .ps-vazio{opacity:0}
+.ps-foto{position:absolute;inset:0;width:100%;height:100%;opacity:0;transform:scale(.82) translate(-10%,7%);transition:opacity .45s,transform 1.1s var(--ease)}
+.ps-slot.on .ps-foto{opacity:1}
+.ps-app.ia .ps-foto{transform:scale(1.32) translateY(2%)}
+.ps-etq{position:absolute;z-index:3;left:10px;top:10px;font:800 .66rem/1 var(--ps-fonte);letter-spacing:.12em;padding:6px 10px;border-radius:999px;background:var(--ps-etq);color:var(--ps-etq-ink);opacity:0;transform:translateY(-6px);transition:opacity .45s .35s,transform .5s .35s var(--ease),background .6s,color .6s,font-family 0s}
+.ps-etq-ini{background:var(--ps-etq-ini);color:#fff}
+.ps-app.m-elegante .ps-etq-ini{color:#f3ebdd}
+.ps-app.ia .ps-etq{opacity:1;transform:none}
+.ps-selo{position:absolute;z-index:4;left:50%;top:50%;display:flex;align-items:center;gap:8px;padding:5px 12px 5px 5px;border-radius:999px;background:var(--ps-selo);color:var(--ps-ink);box-shadow:0 6px 16px rgba(0,0,0,.22);white-space:nowrap;opacity:0;transform:translate(-50%,-50%) scale(.85);transition:opacity .45s .55s,transform .5s .55s var(--ease),background .6s,color .6s}
+.ps-app.ia .ps-selo{opacity:1;transform:translate(-50%,-50%)}
+.ps-logo{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--ps-logo);color:var(--ps-bg);font:800 .8rem/1 var(--ps-fonte);transition:background .6s,color .6s}
+.ps-selo b{display:block;font:700 .74rem/1.15 var(--ps-fonte)}
+.ps-selo small{display:block;font:500 .62rem/1.2 var(--ps-fonte);opacity:.75}
+.ps-titulo{margin:0;text-align:center;font:700 1.12rem/1.2 var(--ps-fonte);opacity:0;transform:translateY(6px);transition:opacity .45s .75s,transform .5s .75s var(--ease)}
+.ps-app.m-elegante .ps-titulo{color:#c8a24a;font-size:1.22rem}
+.ps-app.ia .ps-titulo{opacity:1;transform:none}
+.ps-modelos{display:flex;gap:6px;margin:12px 0 10px;overflow:hidden}
+.ps-modelos i{flex:none;font-style:normal;font-size:.76rem;font-weight:600;padding:7px 12px;border-radius:999px;background:var(--o-pill);color:var(--o-ink);transition:background .3s,color .3s,transform .25s}
+.ps-modelos i.on{background:var(--blue);color:var(--on-acc)}
+.ps-modelos i.toque,.ps-ia.toque,.ps-salvar.toque{transform:scale(.93)}
+.ps-acoes{display:flex;gap:8px}
+.ps-ia,.ps-salvar{display:inline-flex;align-items:center;justify-content:center;gap:7px;border-radius:999px;padding:11px 14px;font-weight:700;font-size:.86rem;transition:transform .25s,background .3s,opacity .3s}
+.ps-ia{position:relative;flex:1;overflow:hidden;background:var(--o-pill);color:var(--o-ink)}
+.ps-ia svg{width:17px;height:17px;color:var(--blue)}
+.ps-ia-m{display:none}
+.ps-app.montando .ps-ia-t{display:none}
+.ps-app.montando .ps-ia-m{display:inline}
+.ps-app.montando .ps-ia::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 20%,rgba(var(--acc-rgb),.28) 50%,transparent 80%);animation:ps-brilho 1s linear infinite}
+@keyframes ps-brilho{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+.ps-salvar{flex:none;background:var(--blue);color:var(--on-acc);padding-inline:22px;opacity:.45}
+.ps-app.ia .ps-salvar{opacity:1}
+.ps-aviso{top:auto;bottom:86px}
+.ps-app.aviso .ps-aviso{opacity:1;transform:none}
+@media (max-width:380px){.ps-selo{padding-right:9px}.ps-selo b{font-size:.68rem}.ps-modelos i{padding:6px 10px;font-size:.72rem}}

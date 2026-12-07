@@ -40,6 +40,19 @@
     <symbol id="od-can" viewBox="0 0 40 64"><path d="M13 32C13 16 17 3 20 2c3 1 7 14 7 30z"/><path d="M9 28h22v18c0 8-6 14-11 16-5-2-11-8-11-16z"/><path class="od-coroa" d="M9 28h22v18c0 8-6 14-11 16-5-2-11-8-11-16z"/></symbol>
     <symbol id="od-inc" viewBox="0 0 40 64"><path d="M12 32C12 16 16 4 20 3c4 1 8 13 8 29z"/><rect x="8" y="28" width="24" height="33" rx="8"/><rect class="od-coroa" x="8" y="28" width="24" height="33" rx="8"/></symbol>
     <symbol id="od-face" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="4" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="8" y="8" width="8" height="8" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 3l5 5M21 3l-5 5M3 21l5-5M21 21l-5-5" stroke="currentColor" stroke-width="1.6" fill="none"/></symbol>
+    <!-- Sorriso desenhado (fotos fictícias do Estúdio de posts; nunca foto real de paciente) -->
+    <clipPath id="sorriso-boca"><path d="M50 64Q100 40 150 64Q100 96 50 64z"/></clipPath>
+    <symbol id="sorriso" viewBox="0 0 200 125">
+      <rect width="200" height="125" fill="#d6a185"/>
+      <ellipse cx="100" cy="64" rx="86" ry="52" fill="#dcab90"/>
+      <path d="M36 64Q68 30 100 38Q132 30 164 64Q132 112 100 110Q68 112 36 64z" fill="#b85a63"/>
+      <path d="M50 64Q100 40 150 64Q100 96 50 64z" fill="#3b1417"/>
+      <g clip-path="url(#sorriso-boca)" fill="var(--dente,#fbf9f1)" stroke="rgba(0,0,0,.18)" stroke-width=".8">
+        <rect x="52" y="44" width="11" height="20" rx="3"/><rect x="63" y="42" width="11.5" height="22" rx="3"/><rect x="74.5" y="40" width="12" height="24" rx="3.5"/><rect x="86.5" y="39" width="13.5" height="26" rx="4"/><rect x="100" y="39" width="13.5" height="26" rx="4"/><rect x="113.5" y="40" width="12" height="24" rx="3.5"/><rect x="125.5" y="42" width="11.5" height="22" rx="3"/><rect x="137" y="44" width="11" height="20" rx="3"/>
+        <rect x="64" y="67" width="10.5" height="16" rx="3"/><rect x="74.5" y="67" width="10" height="18" rx="3"/><rect x="84.5" y="67" width="10" height="19" rx="3"/><rect x="94.5" y="67" width="11" height="19" rx="3"/><rect x="105.5" y="67" width="10" height="19" rx="3"/><rect x="115.5" y="67" width="10" height="18" rx="3"/><rect x="125.5" y="67" width="10.5" height="16" rx="3"/>
+      </g>
+      <path d="M36 64Q68 30 100 38Q132 30 164 64" fill="none" stroke="rgba(0,0,0,.12)" stroke-width="1.5"/>
+    </symbol>
   </svg>
 
   <header class="site-header" id="topo">
@@ -256,6 +269,46 @@
               <span class="enviar" aria-hidden="true">➤</span>
             </div>
             <div class="demo-texto" id="demo-texto" aria-live="off"><span class="cursor"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESTÚDIO DE POSTS (ANTES E DEPOIS) -->
+    <section class="secao" id="posts" aria-labelledby="posts-titulo">
+      <div class="container od-grid">
+        <div class="reveal">
+          <h2 id="posts-titulo"><span data-edit="ps_l1">Antes e depois</span><br /><span class="grad" data-edit="ps_l2">pronto para postar.</span></h2>
+          <p class="lead" data-edit="ps_lead">Escolha a foto do início e a do fim do tratamento. O Lyra monta o post com a logo da clínica e o nome e o CRO do dentista.</p>
+          <ul class="checks claro">
+            <li>Use as fotos da ficha do paciente, da galeria ou da câmera.</li>
+            <li>Toque em “Montar com IA”: o Lyra enquadra o sorriso e deixa o post pronto.</li>
+            <li>Modelos prontos ou com as cores da logo da sua clínica.</li>
+            <li>Nome e CRO do dentista no post, como pede o CFO.</li>
+            <li>Feed, Stories ou Google: salve a imagem e a legenda já sai copiada.</li>
+          </ul>
+        </div>
+        <div class="reveal celular" style="--d:.12s">
+          <div class="od-app ps-app" id="demo-posts" role="img" aria-label="Demonstração do Estúdio de posts: o dentista escolhe a foto inicial e a final do sorriso, toca em Montar com IA e o post fica pronto com as etiquetas Inicial e Final, o nome e o CRO do dentista; depois troca o modelo de cores e salva a imagem com a legenda copiada.">
+            <div class="ps-top" aria-hidden="true">
+              <svg class="ps-voltar" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <b>Estúdio de posts</b>
+              <span class="ps-icos"><svg viewBox="0 0 24 24"><path d="M9 14L4 9l5-5M4 9h10a6 6 0 0 1 0 12h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="6" cy="12" r="2.6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="19" r="2.6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.3 10.8l7.4-4.3M8.3 13.2l7.4 4.3" stroke="currentColor" stroke-width="2"/></svg></span>
+            </div>
+            <div class="ps-arte" aria-hidden="true">
+              <div class="ps-fotos">
+                <div class="ps-slot" id="ps-antes"><span class="ps-vazio"><i>+</i>Foto inicial</span><svg class="ps-foto" viewBox="0 0 200 125" preserveAspectRatio="xMidYMid slice" style="--dente:#d9c07a"><use href="#sorriso"/></svg><span class="ps-etq ps-etq-ini">INICIAL</span></div>
+                <div class="ps-slot" id="ps-depois"><span class="ps-vazio"><i>+</i>Foto final</span><svg class="ps-foto" viewBox="0 0 200 125" preserveAspectRatio="xMidYMid slice" style="--dente:#fbf9f1"><use href="#sorriso"/></svg><span class="ps-etq">FINAL</span></div>
+                <div class="ps-selo"><span class="ps-logo">S</span><span><b>Dra. Ana Souza</b><small>CRO-SP 12345</small></span></div>
+              </div>
+              <p class="ps-titulo">Clareamento dental</p>
+            </div>
+            <div class="ps-modelos" aria-hidden="true"><i id="ps-m-classico" class="on">Clássico</i><i id="ps-m-elegante">Elegante</i><i id="ps-m-marca">Minha marca</i></div>
+            <div class="ps-acoes" aria-hidden="true">
+              <span class="ps-ia" id="ps-ia"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z" fill="currentColor"/></svg><span class="ps-ia-t">Montar com IA</span><span class="ps-ia-m">Montando…</span></span>
+              <span class="ps-salvar" id="ps-salvar">Salvar</span>
+            </div>
+            <div class="ag-aviso ps-aviso" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#25c060"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Imagem salva. Legenda copiada para colar no post.</span></div>
           </div>
         </div>
       </div>
