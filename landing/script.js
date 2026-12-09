@@ -4,6 +4,8 @@
 const LYRA_CONFIG = {
   // E-mail que recebe os contatos.
   email: 'contato@lyradental.com.br',
+  // WhatsApp do suporte (só dígitos, com 55).
+  whatsapp: '5524993132152',
 };
 
 const reduzMovimento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -19,6 +21,14 @@ const reduzMovimento = window.matchMedia('(prefers-reduced-motion: reduce)').mat
 document.querySelectorAll('[data-email]').forEach((a) => {
   const assunto = encodeURIComponent(a.dataset.email || 'Quero conhecer o Lyra Dental');
   a.href = `mailto:${LYRA_CONFIG.email}?subject=${assunto}`;
+});
+
+// Botões que abrem o WhatsApp do suporte com a mensagem pronta
+document.querySelectorAll('[data-whatsapp]').forEach((a) => {
+  const texto = encodeURIComponent(`Olá! ${a.dataset.whatsapp || 'Quero conhecer o Lyra Dental.'}`);
+  a.href = `https://wa.me/${LYRA_CONFIG.whatsapp}?text=${texto}`;
+  a.target = '_blank';
+  a.rel = 'noopener';
 });
 
 // Ano no rodapé
