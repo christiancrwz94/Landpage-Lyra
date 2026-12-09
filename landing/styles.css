@@ -318,6 +318,8 @@ p{margin:0 0 1rem}
 @media (min-width:981px){
   .od-grid>div:first-child{grid-column:2;grid-row:1;align-self:start;padding-top:0}
   .od-grid>div:last-child{grid-column:1;grid-row:1}
+  #posts .od-grid>div:first-child{grid-column:1}  /* antes e depois: texto à esquerda, celular à direita */
+  #posts .od-grid>div:last-child{grid-column:2}
 }
 @media (max-width:980px){
   .od-grid{grid-template-columns:1fr;gap:36px}
@@ -613,6 +615,8 @@ body{background:var(--page);color:var(--ink)}
 .od-t em{color:var(--o-ink)}
 .od-t.on em{color:#fff}
 .od-dente{fill:var(--o-dente);filter:var(--o-linha)}
+.od-raiz{fill:#e8d7a6}
+.od-base{fill:#f8f7f2}
 .od-t.on .od-dente{filter:drop-shadow(0 0 5px color-mix(in srgb,var(--cor) 65%,transparent))}
 :root[data-tema="claro"] .od-t.on{--coroa-f:color-mix(in srgb,var(--cor) 26%,#fff)}
 @media (prefers-color-scheme:light){:root:not([data-tema]) .od-t.on{--coroa-f:color-mix(in srgb,var(--cor) 26%,#fff)}}
@@ -1994,3 +1998,11 @@ a.card.vant{display:block;color:inherit;text-decoration:none}
 .ps-aviso{top:auto;bottom:86px}
 .ps-app.aviso .ps-aviso{opacity:1;transform:none}
 @media (max-width:380px){.ps-selo{padding-right:9px}.ps-selo b{font-size:.68rem}.ps-modelos i{padding:6px 10px;font-size:.72rem}}
+
+/* Fim da página: chamado final e rodapé no mesmo verde, como um bloco só */
+.cta-final,.site-footer{background:linear-gradient(90deg,#435e52,#364c42 55%,#2c4238)}
+.site-footer{border-radius:0;margin-top:0;padding-top:8px}
+/* Curva invertida: as Dúvidas terminam arredondadas por cima do verde (curva para cima) */
+#faq{z-index:2;border-bottom-left-radius:var(--r);border-bottom-right-radius:var(--r)}
+.cta-final{z-index:0;border-radius:0}
+.cta-final::after{display:none}

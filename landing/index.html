@@ -35,10 +35,10 @@
   </svg>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-    <symbol id="od-molar" viewBox="0 0 40 64"><path d="M6 36C4 24 6 9 10 3c3-3 4 6 5 14 1-8 3-14 5-14s4 6 5 14c1-8 2-17 5-14 4 6 6 21 4 33z"/><rect x="3" y="30" width="34" height="31" rx="9"/><rect class="od-coroa" x="3" y="30" width="34" height="31" rx="9"/></symbol>
-    <symbol id="od-pre" viewBox="0 0 40 64"><path d="M9 34C9 20 12 7 16 3c3-2 3 5 4 11 1-6 1-13 4-11 4 4 7 17 7 31z"/><rect x="6" y="29" width="28" height="32" rx="11"/><rect class="od-coroa" x="6" y="29" width="28" height="32" rx="11"/></symbol>
-    <symbol id="od-can" viewBox="0 0 40 64"><path d="M13 32C13 16 17 3 20 2c3 1 7 14 7 30z"/><path d="M9 28h22v18c0 8-6 14-11 16-5-2-11-8-11-16z"/><path class="od-coroa" d="M9 28h22v18c0 8-6 14-11 16-5-2-11-8-11-16z"/></symbol>
-    <symbol id="od-inc" viewBox="0 0 40 64"><path d="M12 32C12 16 16 4 20 3c4 1 8 13 8 29z"/><rect x="8" y="28" width="24" height="33" rx="8"/><rect class="od-coroa" x="8" y="28" width="24" height="33" rx="8"/></symbol>
+    <symbol id="od-molar" viewBox="0 0 40 64"><path class="od-raiz" d="M6 36C4 24 6 9 10 3c3-3 4 6 5 14 1-8 3-14 5-14s4 6 5 14c1-8 2-17 5-14 4 6 6 21 4 33z"/><rect class="od-base" x="3" y="30" width="34" height="31" rx="9"/><rect class="od-coroa" x="3" y="30" width="34" height="31" rx="9"/></symbol>
+    <symbol id="od-pre" viewBox="0 0 40 64"><path class="od-raiz" d="M9 34C9 20 12 7 16 3c3-2 3 5 4 11 1-6 1-13 4-11 4 4 7 17 7 31z"/><rect class="od-base" x="6" y="29" width="28" height="32" rx="11"/><rect class="od-coroa" x="6" y="29" width="28" height="32" rx="11"/></symbol>
+    <symbol id="od-can" viewBox="0 0 40 64"><path class="od-raiz" d="M13 32C13 16 17 3 20 2c3 1 7 14 7 30z"/><path class="od-base" d="M9 28h22v18c0 8-6 14-11 16-5-2-11-8-11-16z"/><path class="od-coroa" d="M9 28h22v18c0 8-6 14-11 16-5-2-11-8-11-16z"/></symbol>
+    <symbol id="od-inc" viewBox="0 0 40 64"><path class="od-raiz" d="M12 32C12 16 16 4 20 3c4 1 8 13 8 29z"/><rect class="od-base" x="8" y="28" width="24" height="33" rx="8"/><rect class="od-coroa" x="8" y="28" width="24" height="33" rx="8"/></symbol>
     <symbol id="od-face" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="4" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="8" y="8" width="8" height="8" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 3l5 5M21 3l-5 5M3 21l5-5M21 21l-5-5" stroke="currentColor" stroke-width="1.6" fill="none"/></symbol>
     <!-- Sorriso desenhado (fotos fictícias do Estúdio de posts; nunca foto real de paciente) -->
     <clipPath id="sorriso-boca"><path d="M50 64Q100 40 150 64Q100 96 50 64z"/></clipPath>
@@ -68,8 +68,8 @@
         <a href="#whatsapp">WhatsApp automático</a>
         <a href="#odontograma">Odontograma por voz</a>
         <a href="#voz">Evolução por voz</a>
-        <a href="#agenda">Agenda</a>
         <a href="#financeiro">Financeiro</a>
+        <a href="#agenda">Agenda</a>
         <a href="#planos">Planos</a>
         <a href="#faq">Dúvidas</a>
       </nav>
@@ -314,46 +314,8 @@
       </div>
     </section>
 
-    <!-- AGENDA INTELIGENTE -->
-    <section class="secao clara" id="agenda" aria-labelledby="agenda-titulo">
-      <div class="container od-grid">
-        <div class="reveal">
-          <h2 id="agenda-titulo"><span data-edit="ag_l1">Sua agenda organizada,</span><br /><span class="grad" data-edit="ag_l2">consulta por consulta.</span></h2>
-          <p class="lead">Veja os horários livres, acompanhe as confirmações e saiba quais pacientes já foram atendidos.</p>
-          <ul class="checks">
-            <li>Dia, semana ou mês: você escolhe como quer ver.</li>
-            <li>Horário livre? Toque nele e marque.</li>
-            <li>Cada consulta com o seu status e a sua cor: agendada, confirmada ou concluída.</li>
-            <li>As confirmações do WhatsApp entram sozinhas na agenda.</li>
-            <li>O paciente pediu para remarcar? Você recebe o aviso no app.</li>
-          </ul>
-        </div>
-        <div class="reveal celular" style="--d:.12s">
-          <div class="od-app ag-app" id="demo-agenda" role="img" aria-label="Demonstração da agenda: um novo horário é marcado às 12h, a paciente Juliana Prado confirma pelo WhatsApp e o status dela muda para Confirmado, e o atendimento do Felipe Andrade passa de Confirmado para Concluído.">
-            <div class="ag-top" aria-hidden="true"><b>Lyra Dental</b>
-              <span class="ag-icos"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 22c1.1 0 2-.9 2-2h-4a2 2 0 0 0 2 2zm6-6v-5c0-3.1-1.6-5.6-4.5-6.3V4a1.5 1.5 0 0 0-3 0v.7C7.6 5.4 6 7.9 6 11v5l-2 2v1h16v-1l-2-2z"/></svg><span class="ag-cal"><i></i><i></i><b>22</b></span><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.9" fill="currentColor"/><circle cx="12" cy="12" r="1.9" fill="currentColor"/><circle cx="12" cy="19" r="1.9" fill="currentColor"/></svg></span>
-            </div>
-            <p class="ag-data" aria-hidden="true">22 de outubro, quinta</p>
-            <div class="ag-nav" aria-hidden="true"><span class="ag-seg"><i class="on">Dia</i><i>Semana</i><i>Mês</i></span><span class="ag-hoje"><svg viewBox="0 0 10 16"><path d="M8 2L2 8l6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hoje<svg viewBox="0 0 10 16"><path d="M2 2l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
-            <ul class="ag-lista" aria-hidden="true">
-              <li class="ag-slot"><time>09</time><div class="ag-card"><div class="ag-info"><b>Beatriz Nogueira</b><span class="ag-tag">Consulta de avaliação</span></div><span class="ag-pill st-conc"><span class="t">Concluído</span><svg class="ag-caret" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="currentColor"/></svg></span></div></li>
-              <li class="ag-slot"><time>10</time><div class="ag-card"><div class="ag-info"><b>Camila Duarte</b><span class="ag-tag">Limpeza</span></div><span class="ag-pill st-conc"><span class="t">Concluído</span><svg class="ag-caret" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="currentColor"/></svg></span></div></li>
-              <li class="ag-slot" id="ag-felipe"><time>11</time><div class="ag-card"><div class="ag-info"><b>Felipe Andrade</b><span class="ag-tag">Clareamento</span></div><span class="ag-pill st-conf"><span class="t">Confirmado</span><svg class="ag-caret" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="currentColor"/></svg></span></div></li>
-              <li class="ag-slot ag-novo" id="ag-novo"><time>12</time><span class="ag-mais" aria-hidden="true"></span><div class="ag-card"><div class="ag-info"><b>Marina Costa</b><span class="ag-tag">Canal</span></div><span class="ag-pill st-ag"><span class="t">Agendado</span><svg class="ag-caret" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="currentColor"/></svg></span></div></li>
-              <li class="ag-slot" id="ag-juliana"><time>14</time><div class="ag-card"><div class="ag-info"><b>Juliana Prado</b><span class="ag-tag">Restauração</span></div><span class="ag-pill st-ag"><span class="t">Agendado</span><svg class="ag-caret" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="currentColor"/></svg></span></div></li>
-              <li class="ag-slot ag-extra"><time>15</time><span class="ag-mais" aria-hidden="true"></span></li>
-              <li class="ag-slot ag-extra"><time>16</time><div class="ag-card"><div class="ag-info"><b>Ricardo Lima</b><span class="ag-tag">Manutenção do aparelho</span></div><span class="ag-pill st-ag"><span class="t">Agendado</span><svg class="ag-caret" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="currentColor"/></svg></span></div></li>
-              <li class="ag-slot ag-extra"><time>17</time><span class="ag-mais" aria-hidden="true"></span></li>
-              <li class="ag-slot ag-extra"><time>18</time><div class="ag-card"><div class="ag-info"><b>Patrícia Gomes</b><span class="ag-tag">Consulta de avaliação</span></div><span class="ag-pill st-conf"><span class="t">Confirmado</span><svg class="ag-caret" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="currentColor"/></svg></span></div></li>
-            </ul>
-            <div class="ag-aviso" id="ag-aviso" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#25c060" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.72.94 3.659 1.437 5.634 1.437h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg><span>Juliana Prado confirmou pelo WhatsApp</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- FINANCEIRO -->
-    <section class="secao" id="financeiro" aria-labelledby="fin-titulo">
+    <section class="secao clara" id="financeiro" aria-labelledby="fin-titulo">
       <div class="container od-grid">
         <div class="reveal">
           <span class="eyebrow" data-edit="fin_eyebrow">Financeiro</span>
@@ -439,6 +401,44 @@
               <p class="fin-ra fin-share"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="6" cy="12" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="18" cy="19" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4" stroke="currentColor" stroke-width="1.8"/></svg>Compartilhar Arquivo PDF</p>
             </div>
           </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AGENDA INTELIGENTE -->
+    <section class="secao" id="agenda" aria-labelledby="agenda-titulo">
+      <div class="container od-grid">
+        <div class="reveal">
+          <h2 id="agenda-titulo"><span data-edit="ag_l1">Sua agenda organizada,</span><br /><span class="grad" data-edit="ag_l2">consulta por consulta.</span></h2>
+          <p class="lead">Veja os horários livres, acompanhe as confirmações e saiba quais pacientes já foram atendidos.</p>
+          <ul class="checks">
+            <li>Dia, semana ou mês: você escolhe como quer ver.</li>
+            <li>Horário livre? Toque nele e marque.</li>
+            <li>Cada consulta com o seu status e a sua cor: agendada, confirmada ou concluída.</li>
+            <li>As confirmações do WhatsApp entram sozinhas na agenda.</li>
+            <li>O paciente pediu para remarcar? Você recebe o aviso no app.</li>
+          </ul>
+        </div>
+        <div class="reveal celular" style="--d:.12s">
+          <div class="od-app ag-app" id="demo-agenda" role="img" aria-label="Demonstração da agenda: um novo horário é marcado às 12h, a paciente Juliana Prado confirma pelo WhatsApp e o status dela muda para Confirmado, e o atendimento do Felipe Andrade passa de Confirmado para Concluído.">
+            <div class="ag-top" aria-hidden="true"><b>Lyra Dental</b>
+              <span class="ag-icos"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 22c1.1 0 2-.9 2-2h-4a2 2 0 0 0 2 2zm6-6v-5c0-3.1-1.6-5.6-4.5-6.3V4a1.5 1.5 0 0 0-3 0v.7C7.6 5.4 6 7.9 6 11v5l-2 2v1h16v-1l-2-2z"/></svg><span class="ag-cal"><i></i><i></i><b>22</b></span><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.9" fill="currentColor"/><circle cx="12" cy="12" r="1.9" fill="currentColor"/><circle cx="12" cy="19" r="1.9" fill="currentColor"/></svg></span>
+            </div>
+            <p class="ag-data" aria-hidden="true">22 de outubro, quinta</p>
+            <div class="ag-nav" aria-hidden="true"><span class="ag-seg"><i class="on">Dia</i><i>Semana</i><i>Mês</i></span><span class="ag-hoje"><svg viewBox="0 0 10 16"><path d="M8 2L2 8l6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hoje<svg viewBox="0 0 10 16"><path d="M2 2l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+            <ul class="ag-lista" aria-hidden="true">
+              <li class="ag-slot"><time>09</time><div class="ag-card"><div class="ag-info"><b>Beatriz Nogueira</b><span class="ag-tag">Consulta de avaliação</span></div><span class="ag-pill st-conc"><span class="t">Concluído</span><svg class="ag-caret" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="currentColor"/></svg></span></div></li>
+              <li class="ag-slot"><time>10</time><div class="ag-card"><div class="ag-info"><b>Camila Duarte</b><span class="ag-tag">Limpeza</span></div><span class="ag-pill st-conc"><span class="t">Concluído</span><svg class="ag-caret" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="currentColor"/></svg></span></div></li>
+              <li class="ag-slot" id="ag-felipe"><time>11</time><div class="ag-card"><div class="ag-info"><b>Felipe Andrade</b><span class="ag-tag">Clareamento</span></div><span class="ag-pill st-conf"><span class="t">Confirmado</span><svg class="ag-caret" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="currentColor"/></svg></span></div></li>
+              <li class="ag-slot ag-novo" id="ag-novo"><time>12</time><span class="ag-mais" aria-hidden="true"></span><div class="ag-card"><div class="ag-info"><b>Marina Costa</b><span class="ag-tag">Canal</span></div><span class="ag-pill st-ag"><span class="t">Agendado</span><svg class="ag-caret" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="currentColor"/></svg></span></div></li>
+              <li class="ag-slot" id="ag-juliana"><time>14</time><div class="ag-card"><div class="ag-info"><b>Juliana Prado</b><span class="ag-tag">Restauração</span></div><span class="ag-pill st-ag"><span class="t">Agendado</span><svg class="ag-caret" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="currentColor"/></svg></span></div></li>
+              <li class="ag-slot ag-extra"><time>15</time><span class="ag-mais" aria-hidden="true"></span></li>
+              <li class="ag-slot ag-extra"><time>16</time><div class="ag-card"><div class="ag-info"><b>Ricardo Lima</b><span class="ag-tag">Manutenção do aparelho</span></div><span class="ag-pill st-ag"><span class="t">Agendado</span><svg class="ag-caret" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="currentColor"/></svg></span></div></li>
+              <li class="ag-slot ag-extra"><time>17</time><span class="ag-mais" aria-hidden="true"></span></li>
+              <li class="ag-slot ag-extra"><time>18</time><div class="ag-card"><div class="ag-info"><b>Patrícia Gomes</b><span class="ag-tag">Consulta de avaliação</span></div><span class="ag-pill st-conf"><span class="t">Confirmado</span><svg class="ag-caret" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="currentColor"/></svg></span></div></li>
+            </ul>
+            <div class="ag-aviso" id="ag-aviso" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#25c060" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.72.94 3.659 1.437 5.634 1.437h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg><span>Juliana Prado confirmou pelo WhatsApp</span></div>
           </div>
         </div>
       </div>
