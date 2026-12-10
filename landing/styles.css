@@ -2006,3 +2006,14 @@ a.card.vant{display:block;color:inherit;text-decoration:none}
 #faq{z-index:2;border-bottom-left-radius:var(--r);border-bottom-right-radius:var(--r)}
 .cta-final{z-index:0;border-radius:0}
 .cta-final::after{display:none}
+
+/* Topo: um botão principal só; planos viram link discreto. */
+.hero-link{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.hero-link:hover{opacity:.8}
+/* Como começar em 3 passos */
+.passos{list-style:none;padding:0;margin:0}
+.passos .card{display:block}
+.passos .card h3{margin:14px 0 8px}
+.passo-n{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:999px;background:rgba(var(--acc-rgb),.12);color:var(--blue);font-weight:800;font-size:1.05rem}
+.passos-ajuda{text-align:center;margin:28px 0 0;color:var(--muted)}
+.passos-ajuda a{color:var(--blue);font-weight:700}
