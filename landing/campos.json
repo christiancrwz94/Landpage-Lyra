@@ -1,15 +1,22 @@
 [
  {
+  "chave": "hero_eyebrow",
+  "grupo": "Topo da página",
+  "label": "Texto pequeno acima do título",
+  "tipo": "curto",
+  "max": 120
+ },
+ {
   "chave": "hero_l1",
   "grupo": "Topo da página",
-  "label": "Título, linha 1",
+  "label": "Título, começo",
   "tipo": "titulo",
   "max": 140
  },
  {
   "chave": "hero_l2",
   "grupo": "Topo da página",
-  "label": "Título, linha 2 (destacada)",
+  "label": "Título, final (destacado)",
   "tipo": "titulo",
   "max": 140
  },
@@ -21,128 +28,142 @@
   "max": 600
  },
  {
-  "chave": "d_wa_t",
-  "grupo": "Quatro cartões do topo",
-  "label": "WhatsApp, título",
+  "chave": "wa_eyebrow",
+  "grupo": "Seção WhatsApp",
+  "label": "Texto pequeno acima do título",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
-  "chave": "d_wa_x",
-  "grupo": "Quatro cartões do topo",
-  "label": "WhatsApp, texto",
-  "tipo": "longo",
-  "max": 600
- },
- {
-  "chave": "d_ag_t",
-  "grupo": "Quatro cartões do topo",
-  "label": "Agenda, título",
-  "tipo": "curto",
-  "max": 120
- },
- {
-  "chave": "d_ag_x",
-  "grupo": "Quatro cartões do topo",
-  "label": "Agenda, texto",
-  "tipo": "longo",
-  "max": 600
- },
- {
-  "chave": "d_od_t",
-  "grupo": "Quatro cartões do topo",
-  "label": "Odontograma, título",
-  "tipo": "curto",
-  "max": 120
- },
- {
-  "chave": "d_od_x",
-  "grupo": "Quatro cartões do topo",
-  "label": "Odontograma, texto",
-  "tipo": "longo",
-  "max": 600
- },
- {
-  "chave": "d_voz_t",
-  "grupo": "Quatro cartões do topo",
-  "label": "Evolução por voz, título",
-  "tipo": "curto",
-  "max": 120
- },
- {
-  "chave": "d_voz_x",
-  "grupo": "Quatro cartões do topo",
-  "label": "Evolução por voz, texto",
-  "tipo": "longo",
-  "max": 600
- },
- {
-  "chave": "ag_eyebrow",
-  "grupo": "Seção Agenda",
-  "label": "Etiqueta acima do título",
-  "tipo": "curto",
-  "max": 120
- },
- {
-  "chave": "ag_l1",
-  "grupo": "Seção Agenda",
-  "label": "Título, linha 1",
+  "chave": "wa_l1",
+  "grupo": "Seção WhatsApp",
+  "label": "Título, começo",
   "tipo": "titulo",
   "max": 140
  },
  {
-  "chave": "ag_l2",
-  "grupo": "Seção Agenda",
-  "label": "Título, linha 2 (destacada)",
+  "chave": "wa_l2",
+  "grupo": "Seção WhatsApp",
+  "label": "Título, final (destacado)",
   "tipo": "titulo",
   "max": 140
  },
  {
-  "chave": "ag_lead",
-  "grupo": "Seção Agenda",
-  "label": "Texto",
+  "chave": "wa_lead",
+  "grupo": "Seção WhatsApp",
+  "label": "Texto de apoio",
   "tipo": "longo",
   "max": 600
  },
  {
-  "chave": "ag_c1",
-  "grupo": "Seção Agenda",
+  "chave": "wa_c1",
+  "grupo": "Seção WhatsApp",
   "label": "Item 1 da lista",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
-  "chave": "ag_c2",
-  "grupo": "Seção Agenda",
+  "chave": "wa_c2",
+  "grupo": "Seção WhatsApp",
   "label": "Item 2 da lista",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
-  "chave": "ag_c3",
-  "grupo": "Seção Agenda",
+  "chave": "wa_c3",
+  "grupo": "Seção WhatsApp",
   "label": "Item 3 da lista",
   "tipo": "curto",
-  "max": 120
+  "max": 300
+ },
+ {
+  "chave": "wa_c4",
+  "grupo": "Seção WhatsApp",
+  "label": "Item 4 da lista",
+  "tipo": "curto",
+  "max": 300
+ },
+ {
+  "chave": "wa_c5",
+  "grupo": "Seção WhatsApp",
+  "label": "Item 5 da lista",
+  "tipo": "curto",
+  "max": 300
+ },
+ {
+  "chave": "wa_c6",
+  "grupo": "Seção WhatsApp",
+  "label": "Item 6 da lista",
+  "tipo": "curto",
+  "max": 300
+ },
+ {
+  "chave": "od_l1",
+  "grupo": "Seção Odontograma",
+  "label": "Título, começo",
+  "tipo": "titulo",
+  "max": 140
+ },
+ {
+  "chave": "od_l2",
+  "grupo": "Seção Odontograma",
+  "label": "Título, final (destacado)",
+  "tipo": "titulo",
+  "max": 140
+ },
+ {
+  "chave": "od_lead",
+  "grupo": "Seção Odontograma",
+  "label": "Texto de apoio",
+  "tipo": "longo",
+  "max": 600
+ },
+ {
+  "chave": "od_c1",
+  "grupo": "Seção Odontograma",
+  "label": "Item 1 da lista",
+  "tipo": "curto",
+  "max": 300
+ },
+ {
+  "chave": "od_c2",
+  "grupo": "Seção Odontograma",
+  "label": "Item 2 da lista",
+  "tipo": "curto",
+  "max": 300
+ },
+ {
+  "chave": "od_c3",
+  "grupo": "Seção Odontograma",
+  "label": "Item 3 da lista",
+  "tipo": "curto",
+  "max": 300
+ },
+ {
+  "chave": "od_c4",
+  "grupo": "Seção Odontograma",
+  "label": "Item 4 da lista",
+  "tipo": "curto",
+  "max": 300
  },
  {
   "chave": "voz_l1",
   "grupo": "Seção Evolução por voz",
-  "label": "Título, linha 1",
+  "label": "Título, começo",
   "tipo": "titulo",
   "max": 140
  },
  {
   "chave": "voz_l2",
   "grupo": "Seção Evolução por voz",
-  "label": "Título, linha 2 (destacada)",
+  "label": "Título, final (destacado)",
   "tipo": "titulo",
   "max": 140
  },
  {
   "chave": "voz_lead",
   "grupo": "Seção Evolução por voz",
-  "label": "Texto",
+  "label": "Texto de apoio",
   "tipo": "longo",
   "max": 600
  },
@@ -151,103 +172,96 @@
   "grupo": "Seção Evolução por voz",
   "label": "Item 1 da lista",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
   "chave": "voz_c2",
   "grupo": "Seção Evolução por voz",
   "label": "Item 2 da lista",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
   "chave": "voz_c3",
   "grupo": "Seção Evolução por voz",
   "label": "Item 3 da lista",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
-  "chave": "od_l1",
-  "grupo": "Seção Odontograma por voz",
-  "label": "Título, parte 1",
+  "chave": "ps_l1",
+  "grupo": "Seção Antes e depois",
+  "label": "Título, começo",
   "tipo": "titulo",
   "max": 140
  },
  {
-  "chave": "od_l2",
-  "grupo": "Seção Odontograma por voz",
-  "label": "Título, parte 2 (destacada)",
+  "chave": "ps_l2",
+  "grupo": "Seção Antes e depois",
+  "label": "Título, final (destacado)",
   "tipo": "titulo",
   "max": 140
  },
  {
-  "chave": "od_lead",
-  "grupo": "Seção Odontograma por voz",
-  "label": "Texto",
+  "chave": "ps_lead",
+  "grupo": "Seção Antes e depois",
+  "label": "Texto de apoio",
   "tipo": "longo",
   "max": 600
  },
  {
-  "chave": "od_c1",
-  "grupo": "Seção Odontograma por voz",
+  "chave": "ps_c1",
+  "grupo": "Seção Antes e depois",
   "label": "Item 1 da lista",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
-  "chave": "od_c2",
-  "grupo": "Seção Odontograma por voz",
-  "label": "Item 1 da lista",
-  "tipo": "curto",
-  "max": 120
- },
- {
-  "chave": "od_c3",
-  "grupo": "Seção Odontograma por voz",
-  "label": "Item 5 da lista",
-  "tipo": "curto",
-  "max": 120
- },
- {
-  "chave": "od_c4",
-  "grupo": "Seção Odontograma por voz",
+  "chave": "ps_c2",
+  "grupo": "Seção Antes e depois",
   "label": "Item 2 da lista",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
-  "chave": "od_c5",
-  "grupo": "Seção Odontograma por voz",
+  "chave": "ps_c3",
+  "grupo": "Seção Antes e depois",
   "label": "Item 3 da lista",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
-  "chave": "od_c6",
-  "grupo": "Seção Odontograma por voz",
+  "chave": "ps_c4",
+  "grupo": "Seção Antes e depois",
   "label": "Item 4 da lista",
   "tipo": "curto",
-  "max": 120
+  "max": 300
+ },
+ {
+  "chave": "ps_c5",
+  "grupo": "Seção Antes e depois",
+  "label": "Item 5 da lista",
+  "tipo": "curto",
+  "max": 300
  },
  {
   "chave": "fin_eyebrow",
   "grupo": "Seção Financeiro",
-  "label": "Etiqueta acima do título",
+  "label": "Texto pequeno acima do título",
   "tipo": "curto",
-  "max": 60
+  "max": 300
  },
  {
   "chave": "fin_l1",
   "grupo": "Seção Financeiro",
-  "label": "Título, linha 1",
+  "label": "Título, começo",
   "tipo": "titulo",
   "max": 140
  },
  {
   "chave": "fin_l2",
   "grupo": "Seção Financeiro",
-  "label": "Título, linha 2 (destacada)",
+  "label": "Título, final (destacado)",
   "tipo": "titulo",
   "max": 140
  },
@@ -263,257 +277,341 @@
   "grupo": "Seção Financeiro",
   "label": "Item 1 da lista",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
   "chave": "fin_c2",
   "grupo": "Seção Financeiro",
   "label": "Item 2 da lista",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
   "chave": "fin_c3",
   "grupo": "Seção Financeiro",
   "label": "Item 3 da lista",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
   "chave": "fin_c4",
   "grupo": "Seção Financeiro",
   "label": "Item 4 da lista",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
   "chave": "fin_c5",
   "grupo": "Seção Financeiro",
   "label": "Item 5 da lista",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
-  "chave": "wa_eyebrow",
-  "grupo": "Seção WhatsApp",
-  "label": "Etiqueta acima do título",
-  "tipo": "curto",
-  "max": 120
- },
- {
-  "chave": "wa_l1",
-  "grupo": "Seção WhatsApp",
-  "label": "Título, linha 1",
+  "chave": "ag_l1",
+  "grupo": "Seção Agenda",
+  "label": "Título, começo",
   "tipo": "titulo",
   "max": 140
  },
  {
-  "chave": "wa_l2",
-  "grupo": "Seção WhatsApp",
-  "label": "Título, linha 2",
+  "chave": "ag_l2",
+  "grupo": "Seção Agenda",
+  "label": "Título, final (destacado)",
   "tipo": "titulo",
   "max": 140
  },
  {
-  "chave": "wa_c1",
-  "grupo": "Seção WhatsApp",
+  "chave": "ag_lead",
+  "grupo": "Seção Agenda",
+  "label": "Texto de apoio",
+  "tipo": "longo",
+  "max": 600
+ },
+ {
+  "chave": "ag_c1",
+  "grupo": "Seção Agenda",
   "label": "Item 1 da lista",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
-  "chave": "wa_c2",
-  "grupo": "Seção WhatsApp",
+  "chave": "ag_c2",
+  "grupo": "Seção Agenda",
   "label": "Item 2 da lista",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
-  "chave": "wa_c3",
-  "grupo": "Seção WhatsApp",
+  "chave": "ag_c3",
+  "grupo": "Seção Agenda",
   "label": "Item 3 da lista",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
-  "chave": "wa_c4",
-  "grupo": "Seção WhatsApp",
+  "chave": "ag_c4",
+  "grupo": "Seção Agenda",
   "label": "Item 4 da lista",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
-  "chave": "wa_c5",
-  "grupo": "Seção WhatsApp",
-  "label": "Item 5 da lista",
-  "tipo": "curto",
-  "max": 120
- },
- {
-  "chave": "rec_titulo",
-  "grupo": "Seção Recursos",
-  "label": "Título",
+  "chave": "rec_l1",
+  "grupo": "Outros recursos",
+  "label": "Título, começo",
   "tipo": "titulo",
   "max": 140
+ },
+ {
+  "chave": "rec_l2",
+  "grupo": "Outros recursos",
+  "label": "Título, final (destacado)",
+  "tipo": "titulo",
+  "max": 140
+ },
+ {
+  "chave": "rec_lead",
+  "grupo": "Outros recursos",
+  "label": "Texto de apoio",
+  "tipo": "longo",
+  "max": 600
  },
  {
   "chave": "rec_c1_t",
-  "grupo": "Seção Recursos",
+  "grupo": "Outros recursos",
   "label": "Cartão 1, título",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
   "chave": "rec_c1_x",
-  "grupo": "Seção Recursos",
+  "grupo": "Outros recursos",
   "label": "Cartão 1, texto",
   "tipo": "longo",
   "max": 600
  },
  {
   "chave": "rec_c2_t",
-  "grupo": "Seção Recursos",
+  "grupo": "Outros recursos",
   "label": "Cartão 2, título",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
   "chave": "rec_c2_x",
-  "grupo": "Seção Recursos",
+  "grupo": "Outros recursos",
   "label": "Cartão 2, texto",
   "tipo": "longo",
   "max": 600
  },
  {
   "chave": "rec_c3_t",
-  "grupo": "Seção Recursos",
+  "grupo": "Outros recursos",
   "label": "Cartão 3, título",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
   "chave": "rec_c3_x",
-  "grupo": "Seção Recursos",
+  "grupo": "Outros recursos",
   "label": "Cartão 3, texto",
   "tipo": "longo",
   "max": 600
  },
  {
   "chave": "rec_c4_t",
-  "grupo": "Seção Recursos",
+  "grupo": "Outros recursos",
   "label": "Cartão 4, título",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
   "chave": "rec_c4_x",
-  "grupo": "Seção Recursos",
+  "grupo": "Outros recursos",
   "label": "Cartão 4, texto",
   "tipo": "longo",
   "max": 600
  },
  {
   "chave": "rec_c5_t",
-  "grupo": "Seção Recursos",
+  "grupo": "Outros recursos",
   "label": "Cartão 5, título",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
   "chave": "rec_c5_x",
-  "grupo": "Seção Recursos",
+  "grupo": "Outros recursos",
   "label": "Cartão 5, texto",
   "tipo": "longo",
   "max": 600
  },
  {
   "chave": "rec_c6_t",
-  "grupo": "Seção Recursos",
+  "grupo": "Outros recursos",
   "label": "Cartão 6, título",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
   "chave": "rec_c6_x",
-  "grupo": "Seção Recursos",
+  "grupo": "Outros recursos",
   "label": "Cartão 6, texto",
   "tipo": "longo",
   "max": 600
  },
  {
-  "chave": "rec_c8_t",
-  "grupo": "Seção Recursos",
-  "label": "Cartão da anamnese, título",
-  "tipo": "curto",
-  "max": 120
- },
- {
-  "chave": "rec_c8_x",
-  "grupo": "Seção Recursos",
-  "label": "Cartão da anamnese, texto",
-  "tipo": "longo",
-  "max": 600
- },
- {
   "chave": "rec_c7_t",
-  "grupo": "Seção Recursos",
+  "grupo": "Outros recursos",
   "label": "Cartão 7, título",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
   "chave": "rec_c7_x",
-  "grupo": "Seção Recursos",
+  "grupo": "Outros recursos",
   "label": "Cartão 7, texto",
   "tipo": "longo",
   "max": 600
  },
  {
-  "chave": "seg_eyebrow",
-  "grupo": "Seção Segurança",
-  "label": "Etiqueta acima do título",
-  "tipo": "curto",
-  "max": 120
+  "chave": "conf_l1",
+  "grupo": "Quem criou",
+  "label": "Título, começo",
+  "tipo": "titulo",
+  "max": 140
  },
  {
-  "chave": "seg_titulo",
-  "grupo": "Seção Segurança",
-  "label": "Título",
+  "chave": "conf_l2",
+  "grupo": "Quem criou",
+  "label": "Título, final (destacado)",
+  "tipo": "titulo",
+  "max": 140
+ },
+ {
+  "chave": "conf_lead",
+  "grupo": "Quem criou",
+  "label": "Texto de apoio",
+  "tipo": "longo",
+  "max": 600
+ },
+ {
+  "chave": "conf_c1_t",
+  "grupo": "Quem criou",
+  "label": "Cartão 1, título",
+  "tipo": "curto",
+  "max": 300
+ },
+ {
+  "chave": "conf_c1_x",
+  "grupo": "Quem criou",
+  "label": "Cartão 1, texto",
+  "tipo": "longo",
+  "max": 600
+ },
+ {
+  "chave": "conf_c2_t",
+  "grupo": "Quem criou",
+  "label": "Cartão 2, título",
+  "tipo": "curto",
+  "max": 300
+ },
+ {
+  "chave": "conf_c2_x",
+  "grupo": "Quem criou",
+  "label": "Cartão 2, texto",
+  "tipo": "longo",
+  "max": 600
+ },
+ {
+  "chave": "conf_c3_t",
+  "grupo": "Quem criou",
+  "label": "Cartão 3, título",
+  "tipo": "curto",
+  "max": 300
+ },
+ {
+  "chave": "conf_c3_x",
+  "grupo": "Quem criou",
+  "label": "Cartão 3, texto",
+  "tipo": "longo",
+  "max": 600
+ },
+ {
+  "chave": "seg_l1",
+  "grupo": "Segurança",
+  "label": "Título, começo",
+  "tipo": "titulo",
+  "max": 140
+ },
+ {
+  "chave": "seg_l2",
+  "grupo": "Segurança",
+  "label": "Título, final (destacado)",
   "tipo": "titulo",
   "max": 140
  },
  {
   "chave": "seg_lead",
-  "grupo": "Seção Segurança",
-  "label": "Texto",
+  "grupo": "Segurança",
+  "label": "Texto de apoio",
   "tipo": "longo",
   "max": 600
  },
  {
   "chave": "seg_c1_t",
-  "grupo": "Seção Segurança",
+  "grupo": "Segurança",
   "label": "Cartão 1, título",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
   "chave": "seg_c1_x",
-  "grupo": "Seção Segurança",
+  "grupo": "Segurança",
   "label": "Cartão 1, texto",
   "tipo": "longo",
   "max": 600
  },
  {
   "chave": "seg_c2_t",
-  "grupo": "Seção Segurança",
+  "grupo": "Segurança",
   "label": "Cartão 2, título",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
   "chave": "seg_c2_x",
-  "grupo": "Seção Segurança",
-  "label": "Cartão 2, texto (use **assim** para negrito)",
+  "grupo": "Segurança",
+  "label": "Cartão 2, texto",
+  "tipo": "longo",
+  "max": 600
+ },
+ {
+  "chave": "seg_c3_t",
+  "grupo": "Segurança",
+  "label": "Cartão 3, título",
+  "tipo": "curto",
+  "max": 300
+ },
+ {
+  "chave": "seg_c3_x",
+  "grupo": "Segurança",
+  "label": "Cartão 3, texto",
+  "tipo": "longo",
+  "max": 600
+ },
+ {
+  "chave": "seg_c4_t",
+  "grupo": "Segurança",
+  "label": "Cartão 4, título",
+  "tipo": "curto",
+  "max": 300
+ },
+ {
+  "chave": "seg_c4_x",
+  "grupo": "Segurança",
+  "label": "Cartão 4, texto",
   "tipo": "longo",
   "max": 600
  },
@@ -536,154 +634,147 @@
   "grupo": "Perguntas frequentes",
   "label": "Pergunta 1",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
   "chave": "faq1_a",
   "grupo": "Perguntas frequentes",
   "label": "Resposta 1",
   "tipo": "longo",
-  "max": 600
+  "max": 1200
  },
  {
   "chave": "faq2_q",
   "grupo": "Perguntas frequentes",
   "label": "Pergunta 2",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
   "chave": "faq2_a",
   "grupo": "Perguntas frequentes",
   "label": "Resposta 2",
   "tipo": "longo",
-  "max": 600
+  "max": 1200
  },
  {
   "chave": "faq3_q",
   "grupo": "Perguntas frequentes",
   "label": "Pergunta 3",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
   "chave": "faq3_a",
   "grupo": "Perguntas frequentes",
   "label": "Resposta 3",
   "tipo": "longo",
-  "max": 600
+  "max": 1200
  },
  {
   "chave": "faq4_q",
   "grupo": "Perguntas frequentes",
   "label": "Pergunta 4",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
   "chave": "faq4_a",
   "grupo": "Perguntas frequentes",
   "label": "Resposta 4",
   "tipo": "longo",
-  "max": 600
+  "max": 1200
  },
  {
   "chave": "faq5_q",
   "grupo": "Perguntas frequentes",
   "label": "Pergunta 5",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
   "chave": "faq5_a",
   "grupo": "Perguntas frequentes",
   "label": "Resposta 5",
   "tipo": "longo",
-  "max": 600
+  "max": 1200
  },
  {
   "chave": "faq6_q",
   "grupo": "Perguntas frequentes",
   "label": "Pergunta 6",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
   "chave": "faq6_a",
   "grupo": "Perguntas frequentes",
   "label": "Resposta 6",
   "tipo": "longo",
-  "max": 600
+  "max": 1200
  },
  {
   "chave": "faq7_q",
   "grupo": "Perguntas frequentes",
   "label": "Pergunta 7",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
   "chave": "faq7_a",
   "grupo": "Perguntas frequentes",
   "label": "Resposta 7",
   "tipo": "longo",
-  "max": 600
+  "max": 1200
  },
  {
   "chave": "faq8_q",
   "grupo": "Perguntas frequentes",
   "label": "Pergunta 8",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
   "chave": "faq8_a",
   "grupo": "Perguntas frequentes",
   "label": "Resposta 8",
   "tipo": "longo",
-  "max": 600
+  "max": 1200
  },
  {
   "chave": "faq9_q",
   "grupo": "Perguntas frequentes",
   "label": "Pergunta 9",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
   "chave": "faq9_a",
   "grupo": "Perguntas frequentes",
   "label": "Resposta 9",
   "tipo": "longo",
-  "max": 600
+  "max": 1200
  },
  {
   "chave": "faq10_q",
   "grupo": "Perguntas frequentes",
   "label": "Pergunta 10",
   "tipo": "curto",
-  "max": 120
+  "max": 300
  },
  {
   "chave": "faq10_a",
   "grupo": "Perguntas frequentes",
   "label": "Resposta 10",
   "tipo": "longo",
-  "max": 600
+  "max": 1200
  },
  {
-  "chave": "faq11_q",
-  "grupo": "Perguntas frequentes",
-  "label": "Pergunta 11",
+  "chave": "seg_eyebrow",
+  "grupo": "Seção Segurança",
+  "label": "Etiqueta acima do título",
   "tipo": "curto",
   "max": 120
- },
- {
-  "chave": "faq11_a",
-  "grupo": "Perguntas frequentes",
-  "label": "Resposta 11",
-  "tipo": "longo",
-  "max": 600
  },
  {
   "chave": "cta_titulo",
