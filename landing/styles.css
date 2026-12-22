@@ -1696,7 +1696,7 @@ body{background:var(--soft)}
 .hero .hero-acoes .hero-cta{margin:0;justify-content:center}
 :root .hero .hero-cta .btn.btn-sec{background:transparent;color:var(--hero-ink,#fff);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}
 :root .hero .hero-cta .btn.btn-sec:hover{background:rgba(255,255,255,.1)}
-.hero-frase{margin:.2rem 0 0;font-size:.95rem;font-weight:700;letter-spacing:.01em;color:var(--hero-ink,#fff);opacity:.92}
+.hero-frase{margin:.2rem 0 0;font-size:.95rem;font-weight:700;letter-spacing:.01em;color:var(--hero-ink,#fff);text-shadow:0 1px 2px rgba(0,0,0,.6),0 0 12px rgba(0,0,0,.45)}  /* sombra: parte da frase fica sobre a mesa clara da foto */
 @media (max-width:620px){.hero .hero-cta .btn{width:100%;justify-content:center}.hero .hero-lead2{display:none}}
 
 /* Quatro motivos logo após o topo (cartões que levam à seção) */
@@ -2017,3 +2017,4 @@ a.card.vant{display:block;color:inherit;text-decoration:none}
 .passo-n{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:999px;background:rgba(var(--acc-rgb),.12);color:var(--blue);font-weight:800;font-size:1.05rem}
 .passos-ajuda{text-align:center;margin:28px 0 0;color:var(--muted)}
 .passos-ajuda a{color:var(--blue);font-weight:700}
+.junto{white-space:nowrap}  /* trechos do topo que nunca se separam: "E você?" e "Sem cartão de crédito." */
