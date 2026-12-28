@@ -611,7 +611,7 @@ function demoWhats(raiz) {
   };
 }
 
-// Estúdio de posts: escolhe as duas fotos, "Montar com IA" deixa o post pronto, troca o modelo e salva
+// Estúdio de posts: escolhe as duas fotos, "Montar post" deixa o post pronto, troca o modelo e salva
 function demoPosts(raiz) {
   const app = por(raiz, 'demo-posts');
   if (!app) return;
@@ -664,7 +664,7 @@ function demoPosts(raiz) {
     await toca(depois);                      // e a final
     depois.classList.add('on');
     await dorme(1300);
-    await toca(ia);                          // Montar com IA
+    await toca(ia);                          // Montar post
     app.classList.add('montando');
     await dorme(1400);
     app.classList.remove('montando');
@@ -1088,7 +1088,7 @@ iniciarDemos(document);
     [800, function () { mover(820, 560); }]
   ]);
 
-  // Celular: agenda (rola) → Pacientes → ficha → odontograma (marca o dente 17) → Financeiro (rola) → Agenda
+  // Celular: conversa do WhatsApp (paciente confirma) → agenda (rola) → Pacientes → ficha → odontograma (marca o dente 17) → Financeiro (rola) → Agenda
   var dedo = cel.querySelector('.hc-cel-dedo'), pags = {};
   Array.prototype.forEach.call(cel.querySelectorAll('.hc-cel-pag'), function (p) { pags[p.getAttribute('data-p')] = p; });
   function rolar(nome, px, instante) {
@@ -1114,7 +1114,10 @@ iniciarDemos(document);
     setTimeout(function () { dedo.classList.remove('on'); }, 1550);
   }
   var celular = roteiro([
-    [0, function () { rolar('agenda', 0, true); rolar('fin', 0, true); abrir('agenda'); }],
+    [0, function () { rolar('agenda', 0, true); rolar('fin', 0, true); pags.wa.setAttribute('data-passo', '0'); abrir('wa'); }],
+    [1800, function () { pags.wa.setAttribute('data-passo', '1'); }],
+    [1300, function () { pags.wa.setAttribute('data-passo', '2'); }],
+    [3200, function () { abrir('agenda'); }],
     [1500, function () { arrastar('agenda', 200, 640, 216.7); }],
     [2900, function () { tocar(146, 806, function () { abrir('pac'); }); }],
     [1700, function () { tocar(133, 111, function () { abrir('ficha'); }); }],
@@ -1125,7 +1128,7 @@ iniciarDemos(document);
     [1300, function () { tocar(243, 806, function () { abrir('fin'); }); }],
     [1500, function () { arrastar('fin', 200, 620, 183.3); }],
     [2900, function () { tocar(48, 806, function () { abrir('agenda'); rolar('agenda', 0, true); }); }],
-    [400, function () { rolar('fin', 0, true); }]
+    [1800, function () { rolar('fin', 0, true); }]
   ]);
 
   var visivel = true;
@@ -1166,3 +1169,22 @@ iniciarDemos(document);
   if (!grade || !('IntersectionObserver' in window)) return;
   new IntersectionObserver(function (e) { raiz.classList.toggle('ver-planos', e[0].isIntersecting); }, { rootMargin: '0px 0px -30% 0px' }).observe(grade);
 })();
+
+/* Fale com a equipe: monta a mensagem e abre o WhatsApp do Lyra. Nada é gravado nem enviado pelo site. */
+(function falarComEquipe() {
+  var form = document.getElementById('contato-form');
+  if (!form) return;
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var d = new FormData(form);
+    var texto = 'Olá! Sou ' + String(d.get('nome')).trim() + ' e quero conhecer o Lyra Dental.\nDentistas: ' + d.get('dentistas') + '.\nHoje uso: ' + d.get('hoje') + '.';
+    location.href = 'https://wa.me/' + LYRA_CONFIG.whatsapp + '?text=' + encodeURIComponent(texto);
+  });
+})();
+
+/* Celular: a lista de cada plano abre e fecha com um toque */
+document.querySelectorAll('.plano-ver').forEach(function (b) {
+  b.addEventListener('click', function () {
+    b.setAttribute('aria-expanded', b.closest('.plano-card').classList.toggle('aberto') ? 'true' : 'false');
+  });
+});

@@ -2020,3 +2020,98 @@ a.card.vant{display:block;color:inherit;text-decoration:none}
 .junto{white-space:nowrap}  /* trechos do topo que nunca se separam: "E você?" e "Sem cartão de crédito." */
 .cta-final p.cta-nota{margin-top:.9rem}  /* afasta a linha do botão */
 .titulo-centro .lead,.planos-sub{text-wrap:balance}  /* sem palavra sozinha na última linha */
+
+/* ===== 26/12: topo claro e centralizado; logo abaixo, cadastro curto ao lado da foto ===== */
+:root .hero.hero-claro{--hero-bg:var(--soft);--hero-ink:var(--ink);--hero-lead:var(--muted);margin-inline:0;margin-bottom:0;padding:76px 0 44px;border-radius:0;background:var(--soft)}
+.hero.hero-claro::after{display:none}
+.hero-claro .hero-copy{max-width:900px}
+.hero-claro h1{font-size:clamp(1.98rem,5.6vw,4.5rem);line-height:1.06}
+:root .hero.hero-claro h1 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+:root .hero.hero-claro .eyebrow{color:var(--eyebrow)}
+.hero-claro .lead{max-width:680px;text-wrap:balance}
+:root .hero.hero-claro .hero-cta .btn{background:var(--blue);color:var(--on-acc);box-shadow:0 12px 30px rgba(var(--acc-rgb),.28)}
+:root .hero.hero-claro .hero-cta .btn:hover{background:var(--blue-2)}
+:root .hero.hero-claro .hero-cta .btn.btn-sec{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px rgba(var(--acc-rgb),.5)}
+:root .hero.hero-claro .hero-cta .btn.btn-sec:hover{background:rgba(var(--acc-rgb),.08)}
+.hero-itens{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;margin:1rem 0 0;padding:0;font-size:.95rem;font-weight:600;color:var(--ink)}
+.hero-itens li::before{content:"✓ ";color:var(--blue);font-weight:800}
+.secao.contato-secao{background:var(--soft);padding:12px 0 calc(64px + var(--r))}
+.contato-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:24px;align-items:stretch}
+.contato{display:flex;flex-direction:column;justify-content:center;gap:24px;padding:36px;border-radius:var(--r);background:var(--card,#fff);box-shadow:var(--card-sh)}
+.contato .btn{font-family:inherit}
+.contato h2{font-size:clamp(1.9rem,2.8vw,2.5rem);color:var(--ink)}
+.contato-txt p{margin:.7rem 0 0;color:var(--muted)}
+.contato-campos{display:grid;gap:16px}
+.contato-campos label{display:grid;gap:6px;font-size:.88rem;font-weight:600;color:var(--ink)}
+.contato-campos input,.contato-campos select{width:100%;min-width:0;min-height:50px;padding:.7rem 1rem;border-radius:16px;border:1.5px solid rgba(var(--acc-rgb),.45);background:transparent;color:var(--ink);font:inherit;font-size:1rem;font-weight:500}
+.contato-campos option{color:#29342e;background:#fff}
+.contato-grid .hero-cena{margin:0;min-width:0;border-radius:var(--r);aspect-ratio:auto;min-height:100%;background:#264939}
+/* a foto cobre o cartão inteiro, com o notebook e o celular à vista */
+.contato-grid .hc-quadro{left:auto;right:-1%;top:auto;bottom:-2%;margin:0;width:auto;height:118%;aspect-ratio:2508/1412;transform-origin:72% 62%}
+@media (max-width:900px){
+  .contato-grid{grid-template-columns:minmax(0,1fr)}
+  .contato-grid .hero-cena{min-height:0;aspect-ratio:1.387}
+  .contato-grid .hc-quadro{left:-72%;right:auto;top:0;bottom:auto;width:172%;height:auto;margin-top:-24.7%}
+}
+@media (max-width:700px){
+  :root .hero.hero-claro{padding:40px 0 30px}
+  .contato{padding:26px 20px;gap:20px}
+  .hero-itens{gap:6px 16px;font-size:.9rem}
+}
+
+/* ===== 26/12: três planos, Pro em cartão escuro ===== */
+#planos .planos-wrap{max-width:1120px}
+.planos-grade .plano-card.destaque{--ink:#fff;--muted:rgba(255,255,255,.78);--line:rgba(255,255,255,.2);--blue:#cfe0d3;--acc-rgb:207,224,211;--on-acc:#2c4238;background:linear-gradient(160deg,#435e52,#2c4238);border:0;box-shadow:0 22px 56px rgba(29,45,37,.34)}
+.planos-grade .plano-card.destaque .plano-botao{background:#fff;color:#2c4238}
+.plano-equipe{display:block;text-align:center;margin-top:.8rem;font-size:.9rem;font-weight:700;color:var(--blue);text-underline-offset:3px}
+.plano-ver{display:none}
+@media (min-width:901px){.planos-grade{grid-template-columns:repeat(3,minmax(0,1fr));max-width:none}}
+@media (min-width:701px) and (max-width:900px){.planos-grade{max-width:520px}}
+@media (max-width:700px){
+  .planos-grade .plano-equipe{grid-column:1/-1;text-align:left;margin-top:.9rem;padding:.35rem 0}
+  .planos-grade .plano-cab{display:none}
+  .plano-ver{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:48px;margin-top:.5rem;padding:.7rem 0 0;border:0;border-top:1px solid var(--line);background:none;color:var(--ink);font:inherit;font-size:.92rem;font-weight:700;text-align:left;cursor:pointer}
+  .plano-ver::after{content:"";flex:none;width:.55rem;height:.55rem;margin-right:.3rem;border-right:2.5px solid var(--blue);border-bottom:2.5px solid var(--blue);transform:rotate(45deg);transition:transform .25s}
+  .aberto .plano-ver::after{transform:rotate(225deg)}
+  .planos-grade .plano-card:not(.aberto) .plano-lista{display:none}
+}
+
+/* Comparação: cabe na tela do celular, sem arrastar para o lado */
+.comparar{margin:54px auto 0;max-width:900px;color:var(--ink)}
+.comparar h3,.planos-duvidas h3{font-size:1.35rem;text-align:center;margin:0 0 1.2rem;color:var(--ink)}
+.comparar table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:.95rem}
+.comparar tr>:first-child{width:43%;text-align:left}
+.comparar th,.comparar td{padding:.85rem .3rem;text-align:center;border-bottom:1px solid var(--line);font-weight:500;line-height:1.35}
+.comparar thead th{font-weight:800}
+.comparar td:nth-child(3),.comparar thead th:nth-child(3){background:rgba(var(--acc-rgb),.1)}
+.comparar .sim{color:var(--blue);font-weight:800}
+.comparar .nao{color:var(--muted)}
+.planos-duvidas{max-width:900px;margin:54px auto 0;text-align:left}
+@media (max-width:700px){.comparar{margin-top:40px}.comparar table{font-size:.8rem}.comparar tr>:first-child{width:37%}.comparar thead th{font-size:.76rem}.planos-duvidas{margin-top:40px}}
+
+/* Topo no celular: a frase do preço quebra em vez de sair do cartão */
+@media (max-width:700px){.hero-nota .junto+.junto{white-space:normal;display:block}}
+/* Cartão escuro: marcadores claros */
+@media (min-width:701px){.planos-grade .destaque .plano-lista li::before{background-color:#cfe0d3}}
+
+/* Conversa do WhatsApp no celular da foto: mesmo texto do lembrete real, paciente fictícia (passos pelo script.js) */
+.hc-wa{background:#efeae2;color:#111b21;font-size:17px;line-height:1.38;text-align:left}
+.hc-wa p{margin:0}
+.hc-wa-top{display:flex;align-items:center;gap:12px;height:76px;padding:0 18px;background:#fff}
+.hc-wa-top>b{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#cfe0d4;color:#2c4238;font-size:20px}
+.hc-wa-top strong{display:block;font-size:19px;line-height:1.2}
+.hc-wa-top small{color:#667781;font-size:14px}
+.hc-wa-corpo{display:flex;flex-direction:column;gap:8px;padding:18px 16px}
+.hc-wa .hc-wa-dia{align-self:center;padding:5px 14px;border-radius:9px;background:#fff;color:#667781;font-size:13px;font-weight:600}
+.hc-wa-msg{max-width:310px;padding:11px 14px 8px;border-radius:14px;box-shadow:0 1px 1px rgba(0,0,0,.1);transition:opacity .35s ease,transform .35s ease}
+.hc-wa-msg small{display:block;margin-top:3px;text-align:right;font-size:12.5px;color:#667781}
+.hc-wa-msg.sai{align-self:flex-end;background:#d9fdd3}
+.hc-wa-msg.entra{align-self:flex-start;min-width:140px;margin-top:10px;background:#fff}
+.hc-wa-bt{align-self:flex-end;width:310px;padding:11px;border-radius:12px;background:#fff;color:#00806a;font-weight:600;text-align:center;box-shadow:0 1px 1px rgba(0,0,0,.1)}
+.hc-wa .hc-wa-aviso{align-self:center;margin-top:16px;padding:10px 18px;border-radius:999px;background:#2c4238;color:#fff;font-weight:600;transition:opacity .35s ease,transform .35s ease}
+.hc-wa[data-passo="0"] .entra,.hc-wa[data-passo="0"] .hc-wa-aviso,.hc-wa[data-passo="1"] .hc-wa-aviso{opacity:0;transform:translateY(10px)}
+
+/* Perfis: link para o plano no pé do cartão, alinhado entre os três */
+.perfis .card{display:flex;flex-direction:column;align-items:flex-start}
+.perfis .card p{margin-bottom:1rem}
+.perfis .card a{margin-top:auto;padding:.35rem 0;color:var(--blue);font-weight:700;text-underline-offset:3px}
