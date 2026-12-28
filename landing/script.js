@@ -611,7 +611,7 @@ function demoWhats(raiz) {
   };
 }
 
-// Estúdio de posts: escolhe as duas fotos, "Montar post" deixa o post pronto, troca o modelo e salva
+// Estúdio de posts: escolhe as duas fotos, "Montar com IA" deixa o post pronto, troca o modelo e salva
 function demoPosts(raiz) {
   const app = por(raiz, 'demo-posts');
   if (!app) return;
@@ -664,7 +664,7 @@ function demoPosts(raiz) {
     await toca(depois);                      // e a final
     depois.classList.add('on');
     await dorme(1300);
-    await toca(ia);                          // Montar post
+    await toca(ia);                          // Montar com IA
     app.classList.add('montando');
     await dorme(1400);
     app.classList.remove('montando');
