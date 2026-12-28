@@ -50,13 +50,13 @@
         <div class="marca"><img class="logo-claro" src="img/logo-icon-claro.png" alt=""><img class="logo-escuro" src="img/logo-icon-escuro.png" alt=""><span>Lyra Dental</span></div>
         <p><a href="index.html">← Voltar ao site</a></p>
         <h1>Política de Privacidade - Lyra Dental</h1>
-        <p><em>Última atualização: 1 de dezembro de 2026</em></p>
+        <p><em>Última atualização: 28 de dezembro de 2026</em></p>
         <p class="nota">O Lyra Dental é um sistema de gestão para clínicas odontológicas. Esta página explica quais dados tratamos, por que, com quem os compartilhamos e como você pode excluí-los. Não vendemos dados, não exibimos anúncios e não usamos rastreadores de publicidade.</p>
 
         <h2>1. Quem é responsável pelos dados</h2>
         <p>Existem dois tipos de dado no Lyra:</p>
         <ul>
-            <li><strong>Dados da sua conta</strong> (profissional/clínica que usa o app): o Lyra é o responsável (controlador).</li>
+            <li><strong>Dados da sua conta</strong> (profissional/clínica que usa o app): o Lyra é o responsável (controlador). O Lyra Dental é oferecido por <strong>68.671.170 Christian da Silva Cruz</strong>, CNPJ <strong>68.671.170/0001-31</strong>, com sede em Resende/RJ.</li>
             <li><strong>Dados dos pacientes</strong> que a clínica cadastra: a <strong>clínica é a responsável (controladora)</strong> e o Lyra atua como <strong>operador</strong>, tratando os dados apenas para prestar o serviço contratado e seguindo as instruções da clínica. A clínica deve manter os registros clínicos pelo prazo exigido pela legislação e pelo conselho profissional antes de excluir a conta.</li>
         </ul>
 
@@ -67,6 +67,8 @@
             <li><strong>Mensagens de WhatsApp</strong> trocadas pela automação da clínica (confirmações, lembretes e respostas automáticas).</li>
             <li><strong>Uso e erros do app:</strong> registramos, de forma técnica, quando o app está em uso (minuto, tela aberta, versão e tipo de aparelho) e os erros do app, sem conteúdo de pacientes, para dar suporte e melhorar o serviço. Esses registros são guardados por até 60 dias.</li>
             <li><strong>Voz:</strong> quando você usa o ditado, o áudio é enviado em tempo real para transcrição e <strong>não é gravado nem guardado pelo Lyra</strong>. Guardamos apenas o texto que você aceita inserir.</li>
+            <li><strong>Imagens enviadas à inteligência artificial:</strong> só quando a clínica usa a leitura de fichas por foto ou o Estúdio de posts com IA. A imagem é enviada para gerar o resultado pedido. Esses recursos podem estar desligados.</li>
+            <li><strong>E-mails do Lyra:</strong> nome e e-mail do titular da conta, para enviar código de acesso, avisos de cobrança e orientações de uso.</li>
             <li><strong>Cobrança:</strong> dados necessários para a assinatura (nome, CPF ou CNPJ, e-mail e situação do pagamento), processados pelo Asaas. O Lyra não armazena número de cartão.</li>
             <li><strong>Dados técnicos:</strong> registros de segurança e de funcionamento (por exemplo, data de acesso e erros), com telefones parcialmente ocultos.</li>
         </ul>
@@ -79,13 +81,18 @@
             <tr><th>Empresa</th><th>Para quê</th></tr>
             <tr><td>Supabase</td><td>Banco de dados e login (servidores nos Estados Unidos).</td></tr>
             <tr><td>Deepgram</td><td>Transcrição do áudio do ditado por voz, em tempo real.</td></tr>
-            <tr><td>Google (Gemini)</td><td>Inteligência artificial: resposta automática a mensagens de pacientes e leitura de imagens de cadastro, quando a clínica usa esses recursos.</td></tr>
+            <tr><td>Google (Gemini)</td><td>Inteligência artificial: leitura de fichas por foto e montagem de posts com as fotos escolhidas pela clínica, somente quando ela usa esses recursos.</td></tr>
             <tr><td>Google (login e Agenda)</td><td>Entrar com a conta Google e sincronizar a agenda, somente se você ativar.</td></tr>
             <tr><td>Meta (WhatsApp Business Platform / Cloud API)</td><td>Envio e recebimento das mensagens do WhatsApp oficial da clínica, quando a clínica conecta o próprio número (servidores nos Estados Unidos).</td></tr>
             <tr><td>YCloud (parceira oficial da Meta)</td><td>Envio e recebimento das mensagens do WhatsApp oficial das clínicas que conectaram o número por meio dela.</td></tr>
             <tr><td>Servidor de cópias de segurança (hospedado na Alemanha)</td><td>Guarda as cópias de segurança do banco de dados.</td></tr>
+            <tr><td>Google Drive</td><td>Guarda uma segunda cópia de segurança do banco de dados, já criptografada antes do envio.</td></tr>
             <tr><td>Asaas</td><td>Cobrança e pagamento da assinatura do Lyra.</td></tr>
             <tr><td>Vercel</td><td>Hospedagem da versão web do app.</td></tr>
+            <tr><td>Anthropic (Claude)</td><td>Inteligência artificial da secretária virtual, que responde dúvidas de pacientes pelo WhatsApp, somente nas clínicas que ativarem o recurso (servidores nos Estados Unidos).</td></tr>
+            <tr><td>Resend</td><td>Envio dos e-mails do Lyra para o titular da conta (servidores nos Estados Unidos).</td></tr>
+            <tr><td>Telegram</td><td>Avisos internos à equipe do Lyra sobre a conta da clínica, como assinatura e cancelamento. Não inclui prontuário nem dados de pacientes.</td></tr>
+            <tr><td>ViaCEP</td><td>Completa o endereço a partir do CEP digitado. Só o CEP é enviado.</td></tr>
         </table>
         <p>Esses fornecedores só podem usar os dados para prestar o serviço ao Lyra. Podemos também compartilhar dados quando a lei exigir.</p>
 
@@ -101,7 +108,7 @@
         <p>A clínica pode desconectar o Lyra a qualquer momento em Configurações do Negócio da Meta (Integrações empresariais) ou pedindo a exclusão da conta. O paciente pode pedir à clínica, a qualquer momento, para não receber mais mensagens.</p>
 
         <h2>5. Transferência internacional</h2>
-        <p>Alguns fornecedores acima ficam fora do Brasil (Estados Unidos e Alemanha). Adotamos fornecedores com medidas de segurança adequadas e tratamos os dados apenas para as finalidades descritas.</p>
+        <p>Alguns fornecedores acima ficam fora do Brasil (principalmente Estados Unidos e Alemanha). Adotamos fornecedores com medidas de segurança adequadas e tratamos os dados apenas para as finalidades descritas.</p>
 
         <h2>6. Segurança</h2>
         <ul>
@@ -120,7 +127,7 @@
         </ul>
 
         <h2>8. Seus direitos (LGPD)</h2>
-        <p>Você pode pedir confirmação do tratamento, acesso, correção, portabilidade, informação sobre compartilhamento e exclusão dos seus dados. <strong>Pacientes</strong> devem fazer o pedido à clínica que os atende, que é a responsável pelos dados; o Lyra apoia a clínica no atendimento. Titulares de contas podem escrever para <a href="mailto:contato@lyradental.com.br">contato@lyradental.com.br</a>.</p>
+        <p>Você pode pedir: confirmação de que tratamos seus dados; acesso; correção; anonimização, bloqueio ou eliminação do que for desnecessário ou excessivo; portabilidade; eliminação dos dados tratados com o seu consentimento; informação sobre com quem compartilhamos; informação sobre a possibilidade de não consentir e o que acontece nesse caso; e a retirada do consentimento. Também é possível reclamar à Autoridade Nacional de Proteção de Dados (ANPD). <strong>Pacientes</strong> devem fazer o pedido à clínica que os atende, que é a responsável pelos dados; o Lyra apoia a clínica no atendimento. Este é o canal para pedidos sobre dados pessoais: <a href="mailto:contato@lyradental.com.br">contato@lyradental.com.br</a>.</p>
 
         <h2>9. Excluir a conta</h2>
         <p>Veja como pedir a exclusão da conta e dos dados em <a href="excluir-conta.html">Como excluir minha conta</a>.</p>
